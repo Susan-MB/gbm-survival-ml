@@ -1,4 +1,5 @@
-Glioblastoma Survival Prediction using Machine Learning
+                         **Glioblastoma Survival Prediction using Machine Learning**
+
 This project applies ML techniques to predict whether a glioblastoma patient will survive mroe than a year based on clinical and tumor-related features. Th goal was to build a simple but interpretable model for clinical risk stratification.
 
 Dataset
